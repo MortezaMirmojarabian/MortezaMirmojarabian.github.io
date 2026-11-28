@@ -1,3 +1,7 @@
+{%- comment -%}
+  The three links jump to the sections of the Home page that have these ids: about, community, contact (see index.html).
+  If you rename or remove one of those sections, change its link here too.
+{%- endcomment -%}
 <footer class="site-footer">
   <div class="container footer-inner">
     <div class="footer-top">
@@ -9,10 +13,10 @@
     </div>
     <div class="footer-bottom">
       <p>&copy; {{ 'now' | date: '%Y' }} {{ site.author.name | default: site.title }}</p>
-      <nav class="footer-contact" aria-label="Contact">
-        <span class="footer-contact-label">Contact</span>
-        <a href="https://t.me/{{ site.telegram }}" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-telegram"/></svg>Telegram<span class="sr-only"> (opens in a new tab)</span></a>
-        <a href="mailto:{{ site.email }}"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="{{ '/' | relative_url }}#about">About</a>
+        <a href="{{ '/' | relative_url }}#community">Community</a>
+        <a href="{{ '/' | relative_url }}#contact">Contact</a>
       </nav>
     </div>
   </div>

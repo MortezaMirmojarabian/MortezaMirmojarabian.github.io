@@ -1035,10 +1035,9 @@ a.pagination-btn:hover { background: var(--bg-muted); text-decoration: none; }
 .footer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; }
 .footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.35rem 1.5rem; margin-top: 1.5rem; }
 .footer-bottom p { margin: 0; }
-.footer-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1.25rem; }
-.footer-contact-label { color: var(--text-muted); }
-.footer-contact a { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--text); text-decoration: none; padding-block: 0.25rem; }
-.footer-contact a:hover { color: var(--blue-text); text-decoration: underline; }
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; }
+.footer-links a { color: var(--text); text-decoration: none; padding-block: 0.4rem; }
+.footer-links a:hover { color: var(--blue-text); text-decoration: underline; }
 
 
 /* 13 · Motion and print ------------------------------------------------------- */

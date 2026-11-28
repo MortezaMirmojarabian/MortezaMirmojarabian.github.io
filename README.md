@@ -31,10 +31,10 @@ Visitors can follow you on X, share each post on Telegram or X, and join your Te
 
 | Key | Put here | Used for |
 | --- | --- | --- |
-| `telegram` | your Telegram username, without `@` | the Telegram cards in **Contact** and in the footer |
+| `telegram` | your Telegram username, without `@` | the Telegram card in **Contact** |
 | `telegram_channel`, `telegram_channel_name` | your channel's username (without `@`) and the name to show | the **Channel** card in **Community** |
 | `telegram_group`, `telegram_group_name` | your group's username (without `@`) and the name to show | the **Group** card in **Community** and the "comment" line at the end of every post |
-| `email` | your public e-mail address | the Email cards in **Contact** and in the footer |
+| `email` | your public e-mail address | the Email card in **Contact** |
 | `x_username` | your X (Twitter) username, without `@` | **Follow on X** buttons, **Share on X** (adds `via`), and the X link-preview tags |
 
 If you change a username, change it here only: every link on the site follows.
@@ -53,6 +53,7 @@ If you change a username, change it here only: every link on the site follows.
 | change colors | the tokens at the top of `assets/css/main.css` (`--blue`, `--bg`, …; the dark theme has its own block) |
 | change the picture shown when a link is shared | `assets/img/og-default.png` (1200 × 630), or `image:` in one post |
 | change the favicon | the files in `assets/img/` and `favicon.ico` |
+| change the footer links (About, Community, Contact) | `_includes/footer.html`. Each one jumps to a section of Home by its `id` in `index.html` (`about`, `community`, `contact`), so keep the two in step |
 
 ## 4. Writing a post
 
