@@ -44,7 +44,7 @@ If you change a username, change it here only: every link on the site follows.
 | I want to… | Edit |
 | --- | --- |
 | change the About text | `index.html` (the `About` section) |
-| change the private-lessons line above the Contact cards | `index.html` (the `Contact` section) |
+| change the private-lessons text above the Contact cards | `index.html` (the `Contact` section) |
 | change the Telegram channel or group | `_config.yml` (`telegram_channel`, `telegram_group` and their names): it updates the Home page and every post |
 | change the "Join the discussion" line at the end of every post | `_layouts/post.html` (the `post-discuss` paragraph) |
 | add, remove or reorder projects | `_data/projects.yml` |
